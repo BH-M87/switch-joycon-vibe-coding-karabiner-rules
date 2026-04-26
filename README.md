@@ -89,3 +89,7 @@ You can also inspect the imported JSON directly from Karabiner's edit view.
 - `button4` -> `enter`
 - `button12` -> `right_option+right_shift`
 - `button15` -> `right_option+spacebar`
+
+## Notes
+
+If you want to add more rules later, it is recommended to update `src/json/joycon.json` first, verify the changes there, and then sync them to `dist/joycon.json`. This keeps the repository easier to maintain and makes it simpler to expand with more controller mappings over time.
